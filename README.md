@@ -1,4 +1,4 @@
-# Automation Engineer
+# Automation Engineer | Data Analyst
 
 ## Featured projects
 
@@ -13,10 +13,6 @@ Plain-English > safe read-only SQL > answer + explanantion. Agentic generate > g
 ### [sql-business-analytics](https://github.com/jaekris/sql-business-analytics)
 Revenue-concentration, churn, cohort & product analyses in pure SQL (CTEs + window functions). Clone and run in under two minutes.
 `SQL · SQLite/PostgreSQL`
-
-### [nihongo-life](https://github.com/jaekris/nihongo-life)
-A live, deployed Japanese-learning RPG. Conversation engine, kana/vocab drills, fill-in-the-blank. [Play it](https://nihongolife.streamlit.app/).
-`Streamlit · pandas`
 
 ### [customer-dedup](https://github.com/jaekris/customer-dedup)
 Record-linkage & deduplication engine. Fuzzy matching, scoring, auto-merge vs. review tiers.
